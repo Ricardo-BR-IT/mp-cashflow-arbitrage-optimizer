@@ -1,0 +1,27 @@
+{
+  "slug": "mp-cashflow-arbitrage-optimizer",
+  "name": "MP-Cashflow-Arbitrage-Optimizer",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • Financial Reconciliation & Fee Optimization",
+  "pitch_summary": "Automates the selection of optimal liberation windows (D+0 vs D+14) by calculating real-time cost-of-capital against net settlement fees, preventing margin erosion on high-volume PIX and credit transactions.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "calculate_optimal_liberation_window",
+    "reconcile_net_settlement_variance",
+    "flag_fee_leakage_anomalies"
+  ],
+  "sample_payload": {
+    "transaction_amount": 1500.5,
+    "current_liberation_days": 14,
+    "merchant_cost_of_capital_monthly": 0.018,
+    "fee_structure_id": "standard_checkout_pro",
+    "is_pix_transaction": false,
+    "expected_net_payout": 1425.47
+  },
+  "scopes": [
+    "read",
+    "payments.read",
+    "offline_access"
+  ],
+  "payment_url": "https://buy.stripe.com/fZu8wR681e0y5C47k79MZ0G"
+}
